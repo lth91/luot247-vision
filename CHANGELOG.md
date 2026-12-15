@@ -1,3 +1,10 @@
+# [1.124.0](https://github.com/lth91/luot247-vision/compare/v1.123.4...v1.124.0) (2026-12-15)
+
+
+### Features
+
+* **views:** tăng view hàng ngày thêm 5% — dao động 3.940–5.355, trần 5.440 ([#217](https://github.com/lth91/luot247-vision/issues/217)) ([fd044b3](https://github.com/lth91/luot247-vision/commit/fd044b31ab3b074abeb479460fd184ba8adc8c20))
+
 ## [1.123.4](https://github.com/lth91/luot247-vision/compare/v1.123.3...v1.123.4) (2026-11-05)
 
 
