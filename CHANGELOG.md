@@ -1,3 +1,10 @@
+## [1.124.1](https://github.com/lth91/luot247-vision/compare/v1.124.0...v1.124.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **db:** job dọn dẹp đêm hết bị cắt (thêm index news_id) + quét tin dò trùng qua bảng 30 ngày ([#219](https://github.com/lth91/luot247-vision/issues/219)) ([67e06ab](https://github.com/lth91/luot247-vision/commit/67e06ab1ee3a68466bc84adda95f9dd9ead8075c))
+
 # [1.124.0](https://github.com/lth91/luot247-vision/compare/v1.123.4...v1.124.0) (2026-12-15)
 
 
